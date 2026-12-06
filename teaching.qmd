@@ -10,6 +10,12 @@ A graduate course I designed for the Master of Health Industry Administration pr
 
 [View the course materials →](https://cbchiarot.github.io/mhia6160/)
 
+## Equal in Theory, Inequitable in Practice (teaching demonstration)
+
+A 15-minute interactive lecture on equitable access to health services. Students step into the role of a District Health Director in Kalabo, Zambia, and use a browser-based app to weigh efficiency against equity when planning a facility network. Built with Quarto and Shinylive, using open data only.
+
+[View the slides →](https://cbchiarot.github.io/unf-teaching-demo/deck/) · [Try the app →](https://cbchiarot.github.io/unf-teaching-demo/deck/app/)
+
 ## Courses taught
 
 | Course | Institution | Level |
